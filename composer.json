@@ -2,7 +2,7 @@
   "name": "logburnercost/craft-uk-stove-sizing",
   "description": "Offline UK wood-burning stove kW sizing, regional GBP installation cost bands, Approved Document J hearth/clearance checks, and caller-rate fuel cost calculator for Craft CMS 4 & 5.",
   "type": "craft-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "craft",
     "cms",
@@ -38,8 +38,8 @@
   "extra": {
     "name": "UK Stove Sizing & Part J Calculator",
     "handle": "uk-stove-sizing",
-    "developer": "LogBurnerCost",
-    "developerUrl": "https://logburnercost.co.uk/",
+    "developer": "Known by One",
+    "developerUrl": "https://knownbyone.com",
     "documentationUrl": "https://logburnercost.co.uk/what-size-log-burner-do-i-need",
     "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-uk-stove-sizing/main/CHANGELOG.md",
     "hasCpSettings": false,
